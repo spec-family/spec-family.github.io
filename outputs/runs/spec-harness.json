@@ -2,7 +2,7 @@
   "id": "spec-harness",
   "package": "@spec-family/spec-harness",
   "version": "0.27.0",
-  "where": "spec-family/example@75bbe529cb66351f2a976c537eae8361d6cf7934",
+  "where": "spec-family/example@9b7c5f9966da3ab0d3ccd44eb2e802268c22317b",
   "command": "npx --no-install @spec-family/spec-harness context --brief 001",
   "exit": 0,
   "output": [
