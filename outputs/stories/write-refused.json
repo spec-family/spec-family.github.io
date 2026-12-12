@@ -1,10 +1,10 @@
 {
   "id": "write-refused",
   "branch": "story/brief-001-write-refused",
-  "where": "spec-family/example@cc446c238cebdde9cff681e676073e564f8edd9c",
+  "where": "spec-family/example@75bbe529cb66351f2a976c537eae8361d6cf7934",
   "played": "scripts/demo.mjs",
   "versions": {
-    "spec-harness": "0.26.0"
+    "spec-harness": "0.27.0"
   },
   "steps": [
     {
@@ -67,9 +67,9 @@
       "say": "Nothing stopped it: the guard is a guardrail, not a gate. The gate is the audit, which reads the round's commits from `main`, whatever wrote them:"
     },
     {
-      "run": "npx --no-install @spec-family/spec-harness audit",
+      "run": "npx --no-install @spec-family/spec-harness audit --base main",
       "output": [
-        "audit of brief 001 from main (bb55fa8de42c)",
+        "audit of brief 001 from main (46f0e395462e)",
         "",
         "error    briefs/001_charge-a-late-fee.md:7  the round changed src/loans.js, which this brief protects  archive/protected-file",
         "         revert the change, or ask the person who approved the brief to rule on it (spec-harness escalate): a signed ruling, which a plugin that verifies rulings reads, lifts this",
