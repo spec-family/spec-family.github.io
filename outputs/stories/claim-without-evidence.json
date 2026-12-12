@@ -1,10 +1,10 @@
 {
   "id": "claim-without-evidence",
   "branch": "story/claim-without-evidence",
-  "where": "spec-family/example@e4672958d60025d0502b78672039fc48c8cd533a",
+  "where": "spec-family/example@cc446c238cebdde9cff681e676073e564f8edd9c",
   "played": "scripts/demo.mjs",
   "versions": {
-    "spec-graph": "0.27.0",
+    "spec-graph": "0.28.0",
     "spec-guard": "0.36.0"
   },
   "steps": [
@@ -71,7 +71,7 @@
         "",
         "options from .spec-guard.json: claims",
         "",
-        "5 claims: Implemented 4, Specified 1 · 19ms",
+        "5 claims: Implemented 4, Specified 1 · 26ms",
         "✖ 1 claim finding"
       ],
       "exit": 1
@@ -92,7 +92,7 @@
         "    commit \"Renew a loan once\" is not in the history of HEAD",
         "    → name a commit HEAD reaches, by its subject as written or by the start of its hash",
         "",
-        "2 errors · 157.52ms",
+        "2 errors · 198.29ms",
         "✖ the specification graph is inconsistent"
       ],
       "exit": 1

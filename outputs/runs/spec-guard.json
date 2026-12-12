@@ -2,13 +2,13 @@
   "id": "spec-guard",
   "package": "@spec-family/spec-guard",
   "version": "0.36.0",
-  "where": "spec-family/example@e4672958d60025d0502b78672039fc48c8cd533a",
+  "where": "spec-family/example@cc446c238cebdde9cff681e676073e564f8edd9c",
   "command": "npx --no-install @spec-family/spec-guard",
   "exit": 0,
   "output": [
     "spec-guard 3 specs · 6 assertions · javascript",
     "",
-    "6 passed · 29ms",
+    "6 passed · 32ms",
     "✔ every spec assertion holds"
   ]
 }

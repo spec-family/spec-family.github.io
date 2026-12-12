@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@spec-family/spec-brief": "0.16.0",
-    "@spec-family/spec-graph": "0.27.0",
+    "@spec-family/spec-graph": "0.28.0",
     "@spec-family/spec-guard": "0.36.0",
     "@spec-family/spec-harness": "0.26.0",
     "pagefind": "1.6.0"
