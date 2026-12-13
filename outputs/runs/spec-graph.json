@@ -1,14 +1,14 @@
 {
   "id": "spec-graph",
   "package": "@spec-family/spec-graph",
-  "version": "0.29.0",
-  "where": "spec-family/example@b21f9e7f3c35bbcba4576985b3e19efffa5517d1",
+  "version": "0.30.0",
+  "where": "spec-family/example@274f10ebba884cd8bbb625d8f9f1b513ce48f772",
   "command": "npx --no-install @spec-family/spec-graph check",
   "exit": 0,
   "output": [
     "spec-graph 8 documents · 13 items · 24 relations · 7 open",
     "",
-    "104.29ms",
+    "68.27ms",
     "✔ the specification graph is consistent"
   ]
 }
