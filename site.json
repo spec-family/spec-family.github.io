@@ -5,7 +5,7 @@
   "overview": "https://github.com/spec-family/spec-core/blob/main/docs/overview.md",
   "example": {
     "repository": "spec-family/example",
-    "commit": "e68149f329538143c308439da4e61123372ca236"
+    "commit": "027029dbc773f1ff0cc15a8aeb31fbb44cef85c1"
   },
   "stories": [
     { "id": "write-refused", "branch": "story/brief-001-write-refused", "pull": 2, "red": "round" },

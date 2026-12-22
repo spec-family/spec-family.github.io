@@ -1,8 +1,8 @@
 {
   "id": "spec-harness",
   "package": "@spec-family/spec-harness",
-  "version": "0.29.0",
-  "where": "spec-family/example@e68149f329538143c308439da4e61123372ca236",
+  "version": "0.30.0",
+  "where": "spec-family/example@027029dbc773f1ff0cc15a8aeb31fbb44cef85c1",
   "command": "npx --no-install @spec-family/spec-harness context --brief 001",
   "exit": 0,
   "output": [
