@@ -17,10 +17,10 @@
     "serve": "node scripts/serve.mjs"
   },
   "devDependencies": {
-    "@spec-family/spec-brief": "0.17.0",
-    "@spec-family/spec-graph": "0.31.0",
-    "@spec-family/spec-guard": "0.37.0",
-    "@spec-family/spec-harness": "0.29.0",
+    "@spec-family/spec-brief": "0.18.0",
+    "@spec-family/spec-graph": "0.32.0",
+    "@spec-family/spec-guard": "0.38.0",
+    "@spec-family/spec-harness": "0.30.0",
     "pagefind": "1.6.0"
   }
 }
