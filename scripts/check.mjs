@@ -229,7 +229,7 @@ function checkText(textFiles, pinned) {
         if (m[1] !== '--no-install' || !scoped) fail(where, `runs ${BT}${m[0]}${BT}: every npx here takes --no-install and a scoped name`);
       }
     }
-    if (/(?<![A-Za-z])Mente(?![a-z])/.test(text)) fail(where, 'names Mente');
+    if (/(?<![A-Za-z])Men[a-z]e(?![a-z])/.test(text)) fail(where, 'names a project the site does not name');
     if (file.endsWith('.md') && /<!--|[{][{]|[ ][{][.#][A-Za-z]/.test(withoutFences(raw))) fail(where, 'holds a comment, a placeholder or an attribute the build should have taken out');
   }
 }
