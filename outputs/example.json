@@ -1,6 +1,6 @@
 {
   "repository": "spec-family/example",
-  "commit": "c41c0e043530397583e3e6d90c633b33acf523d1",
+  "commit": "9d56d1a2b7aeeec433e7c2a215174bffe8615a53",
   "files": [
     ".claude/settings.json",
     ".gitattributes",
