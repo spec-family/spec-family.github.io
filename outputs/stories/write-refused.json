@@ -1,10 +1,10 @@
 {
   "id": "write-refused",
   "branch": "story/brief-001-write-refused",
-  "where": "spec-family/example@c41c0e043530397583e3e6d90c633b33acf523d1",
+  "where": "spec-family/example@9d56d1a2b7aeeec433e7c2a215174bffe8615a53",
   "played": "scripts/demo.mjs",
   "versions": {
-    "spec-harness": "0.30.0"
+    "spec-harness": "0.30.1"
   },
   "steps": [
     {
@@ -69,7 +69,7 @@
     {
       "run": "npx --no-install @spec-family/spec-harness audit --base main",
       "output": [
-        "audit of brief 001 from main (efc0e0f4dc9f)",
+        "audit of brief 001 from main (f6efb888be84)",
         "",
         "error    briefs/001_charge-a-late-fee.md:7  the round changed src/loans.js, which this brief protects  archive/protected-file",
         "         revert the change, or ask the person who approved the brief to rule on it (spec-harness escalate): a signed ruling, which a plugin that verifies rulings reads, lifts this",
